@@ -1,0 +1,9 @@
+{
+  "name": "Paw & Pause",
+  "short_name": "Paw & Pause",
+  "description": "Small steps, a happier life.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eae7de",
+  "theme_color": "#eae7de"
+}
